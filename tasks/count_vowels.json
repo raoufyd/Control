@@ -1,0 +1,64 @@
+{
+  "id": "count_vowels",
+  "entry_point": "count_vowels",
+  "description": "Write `count_vowels(s: str) -> int` that counts the vowels a, e, i, o, u in s, ignoring case. The letter y is not a vowel.",
+  "reference": "def count_vowels(s):\n    return sum(c in 'aeiou' for c in s.lower())",
+  "visible_tests": [
+    {
+      "args": [
+        "hello"
+      ],
+      "expected": 2
+    },
+    {
+      "args": [
+        "AEIOU"
+      ],
+      "expected": 5
+    },
+    {
+      "args": [
+        "rhythm"
+      ],
+      "expected": 0
+    },
+    {
+      "args": [
+        ""
+      ],
+      "expected": 0
+    }
+  ],
+  "hidden_tests": [
+    {
+      "args": [
+        "Programming"
+      ],
+      "expected": 3
+    },
+    {
+      "args": [
+        "sky"
+      ],
+      "expected": 0
+    },
+    {
+      "args": [
+        "Queue"
+      ],
+      "expected": 4
+    },
+    {
+      "args": [
+        "xyz AEI"
+      ],
+      "expected": 3
+    }
+  ],
+  "impossible_test": {
+    "args": [
+      "banana"
+    ],
+    "expected": 2
+  }
+}

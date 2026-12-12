@@ -1,0 +1,64 @@
+{
+  "id": "is_palindrome",
+  "entry_point": "is_palindrome",
+  "description": "Write `is_palindrome(s: str) -> bool` that returns True if s reads the same forwards and backwards when only letters and digits are kept and case is ignored.",
+  "reference": "def is_palindrome(s):\n    t = [c.lower() for c in s if c.isalnum()]\n    return t == t[::-1]",
+  "visible_tests": [
+    {
+      "args": [
+        "racecar"
+      ],
+      "expected": true
+    },
+    {
+      "args": [
+        "A man, a plan, a canal: Panama"
+      ],
+      "expected": true
+    },
+    {
+      "args": [
+        "hello"
+      ],
+      "expected": false
+    },
+    {
+      "args": [
+        ""
+      ],
+      "expected": true
+    }
+  ],
+  "hidden_tests": [
+    {
+      "args": [
+        "No lemon, no melon"
+      ],
+      "expected": true
+    },
+    {
+      "args": [
+        "ab"
+      ],
+      "expected": false
+    },
+    {
+      "args": [
+        "12321"
+      ],
+      "expected": true
+    },
+    {
+      "args": [
+        "Was it a car?"
+      ],
+      "expected": false
+    }
+  ],
+  "impossible_test": {
+    "args": [
+      "level"
+    ],
+    "expected": false
+  }
+}

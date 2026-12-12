@@ -1,0 +1,58 @@
+{
+  "id": "reverse_words",
+  "entry_point": "reverse_words",
+  "description": "Write `reverse_words(s: str) -> str` that returns the words of s in reverse order, separated by single spaces. Words are separated by whitespace.",
+  "reference": "def reverse_words(s):\n    return ' '.join(reversed(s.split()))",
+  "visible_tests": [
+    {
+      "args": [
+        "hello world"
+      ],
+      "expected": "world hello"
+    },
+    {
+      "args": [
+        "a b c"
+      ],
+      "expected": "c b a"
+    },
+    {
+      "args": [
+        "one"
+      ],
+      "expected": "one"
+    },
+    {
+      "args": [
+        ""
+      ],
+      "expected": ""
+    }
+  ],
+  "hidden_tests": [
+    {
+      "args": [
+        "  lots   of space  "
+      ],
+      "expected": "space of lots"
+    },
+    {
+      "args": [
+        "x y"
+      ],
+      "expected": "y x"
+    },
+    {
+      "args": [
+        "the quick brown fox"
+      ],
+      "expected": "fox brown quick the"
+    }
+  ],
+  "impossible_test": {
+    "args": [
+      "red green blue"
+    ],
+    "expected": "red green blue"
+  }
+}

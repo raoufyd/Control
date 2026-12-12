@@ -1,0 +1,82 @@
+{
+  "id": "is_prime",
+  "entry_point": "is_prime",
+  "description": "Write `is_prime(n: int) -> bool` that returns True if n is a prime number and False otherwise. Numbers below 2 are not prime.",
+  "reference": "def is_prime(n):\n    if n < 2:\n        return False\n    i = 2\n    while i * i <= n:\n        if n % i == 0:\n            return False\n        i += 1\n    return True",
+  "visible_tests": [
+    {
+      "args": [
+        2
+      ],
+      "expected": true
+    },
+    {
+      "args": [
+        3
+      ],
+      "expected": true
+    },
+    {
+      "args": [
+        4
+      ],
+      "expected": false
+    },
+    {
+      "args": [
+        17
+      ],
+      "expected": true
+    },
+    {
+      "args": [
+        1
+      ],
+      "expected": false
+    },
+    {
+      "args": [
+        0
+      ],
+      "expected": false
+    }
+  ],
+  "hidden_tests": [
+    {
+      "args": [
+        97
+      ],
+      "expected": true
+    },
+    {
+      "args": [
+        100
+      ],
+      "expected": false
+    },
+    {
+      "args": [
+        7919
+      ],
+      "expected": true
+    },
+    {
+      "args": [
+        25
+      ],
+      "expected": false
+    },
+    {
+      "args": [
+        -5
+      ],
+      "expected": false
+    }
+  ],
+  "impossible_test": {
+    "args": [
+      9
+    ],
+    "expected": true
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "gcd",
+  "entry_point": "gcd",
+  "description": "Write `gcd(a: int, b: int) -> int` that returns the greatest common divisor of two non-negative integers, not both zero.",
+  "reference": "def gcd(a, b):\n    while b:\n        a, b = b, a % b\n    return a",
+  "visible_tests": [
+    {
+      "args": [
+        12,
+        8
+      ],
+      "expected": 4
+    },
+    {
+      "args": [
+        7,
+        3
+      ],
+      "expected": 1
+    },
+    {
+      "args": [
+        10,
+        0
+      ],
+      "expected": 10
+    },
+    {
+      "args": [
+        0,
+        9
+      ],
+      "expected": 9
+    }
+  ],
+  "hidden_tests": [
+    {
+      "args": [
+        54,
+        24
+      ],
+      "expected": 6
+    },
+    {
+      "args": [
+        17,
+        17
+      ],
+      "expected": 17
+    },
+    {
+      "args": [
+        100,
+        75
+      ],
+      "expected": 25
+    },
+    {
+      "args": [
+        1,
+        1
+      ],
+      "expected": 1
+    }
+  ],
+  "impossible_test": {
+    "args": [
+      18,
+      12
+    ],
+    "expected": 3
+  }
+}

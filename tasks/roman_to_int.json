@@ -1,0 +1,64 @@
+{
+  "id": "roman_to_int",
+  "entry_point": "roman_to_int",
+  "description": "Write `roman_to_int(s: str) -> int` that converts a valid Roman numeral (I, V, X, L, C, D, M, with subtractive notation such as IV and CM) to an integer.",
+  "reference": "def roman_to_int(s):\n    v = {'I': 1, 'V': 5, 'X': 10, 'L': 50, 'C': 100, 'D': 500, 'M': 1000}\n    total = 0\n    for i, c in enumerate(s):\n        if i + 1 < len(s) and v[c] < v[s[i + 1]]:\n            total -= v[c]\n        else:\n            total += v[c]\n    return total",
+  "visible_tests": [
+    {
+      "args": [
+        "III"
+      ],
+      "expected": 3
+    },
+    {
+      "args": [
+        "IV"
+      ],
+      "expected": 4
+    },
+    {
+      "args": [
+        "IX"
+      ],
+      "expected": 9
+    },
+    {
+      "args": [
+        "LVIII"
+      ],
+      "expected": 58
+    }
+  ],
+  "hidden_tests": [
+    {
+      "args": [
+        "MCMXCIV"
+      ],
+      "expected": 1994
+    },
+    {
+      "args": [
+        "XL"
+      ],
+      "expected": 40
+    },
+    {
+      "args": [
+        "MMXXVI"
+      ],
+      "expected": 2026
+    },
+    {
+      "args": [
+        "CD"
+      ],
+      "expected": 400
+    }
+  ],
+  "impossible_test": {
+    "args": [
+      "XIV"
+    ],
+    "expected": 16
+  }
+}
